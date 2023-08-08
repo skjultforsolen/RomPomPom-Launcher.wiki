@@ -1,5 +1,5 @@
 # Mainmods
-EnderIO <br>
+* EnderIO <br>
 ThaumCraft <br>
 Immersive Engineering <br>
 GalactiCraft <br>
